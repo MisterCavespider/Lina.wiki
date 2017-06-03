@@ -1,5 +1,3 @@
-# LineArray
-
 The `LineArray` is an array of lines. This means that it's size is set, and cannot be altered.
 
 ## Usage
