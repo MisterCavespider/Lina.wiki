@@ -1,5 +1,3 @@
-# LineString
-
 A `LineString` is a list of lines with a variable length. This means you can keep adding points, and the line will stretch!
 
 To prevent the string becoming too long, the user can set a value called `maxSize`. If there are more points than allowed, the `LineString` will start removing points, beginning with those which have been in the list the longest.
