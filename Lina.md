@@ -1,5 +1,3 @@
-# Lina
-
 `Lina` is the central interface used in this library.
 
 ## Usage
