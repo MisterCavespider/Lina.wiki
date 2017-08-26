@@ -3,3 +3,5 @@
   - [LineArray](LineArray)
   - [LineString](LineString)
 - [Tracer](Tracer)
+  - [TimeTracer](TimeTracer)
+  - [DistanceTracer](DistanceTracer)
