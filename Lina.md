@@ -1,10 +1,11 @@
 `Lina` is the central interface used in this library.
 
 ## Usage
+It is assumed that classes which use Lina extend `Mesh`.
 
 Implementing `Lina` is quite simple:
  - `setAllBuffers()` is supposed to call `setIndexBuffer()`, `setVertexBuffer()`, and `setColorBuffer()`. Optionally also some other update calls.
- - `setIndexBuffer()` must set the buffer for the indices of the `Mesh` (it is assumed that classes which use Lina are Meshes).
+ - `setIndexBuffer()` must set the buffer for the indices of the `Mesh`.
  - `setVertexBuffer()` must set the buffer for the vertices.
  - `setColorBuffer()` must set the buffer for the colors.
 
